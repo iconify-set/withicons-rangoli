@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsRangoli: string
 {
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:a-arrow-down */
+    case AArrowDown = 'withicons-rangoli:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:a-arrow-up */
+    case AArrowUp = 'withicons-rangoli:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:a-large-small */
     case ALargeSmall = 'withicons-rangoli:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:abacus */
+    case Abacus = 'withicons-rangoli:abacus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:accessibility */
     case Accessibility = 'withicons-rangoli:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:alarm-clock-off */
     case AlarmClockOff = 'withicons-rangoli:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-rangoli:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:alert-circle */
     case AlertCircle = 'withicons-rangoli:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:angry */
     case Angry = 'withicons-rangoli:angry';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ant */
+    case Ant = 'withicons-rangoli:ant';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:aperture */
     case Aperture = 'withicons-rangoli:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:armchair */
     case Armchair = 'withicons-rangoli:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-big-down */
+    case ArrowBigDown = 'withicons-rangoli:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-big-left */
+    case ArrowBigLeft = 'withicons-rangoli:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-big-right */
+    case ArrowBigRight = 'withicons-rangoli:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-big-up */
     case ArrowBigUp = 'withicons-rangoli:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-rangoli:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-down-up */
+    case ArrowDownUp = 'withicons-rangoli:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-left */
     case ArrowLeft = 'withicons-rangoli:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-right */
     case ArrowRight = 'withicons-rangoli:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-right-left */
+    case ArrowRightLeft = 'withicons-rangoli:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-rangoli:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-rangoli:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:avocado */
+    case Avocado = 'withicons-rangoli:avocado';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:award */
     case Award = 'withicons-rangoli:award';
 
@@ -298,14 +331,26 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-rangoli:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-help */
+    case BadgeHelp = 'withicons-rangoli:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-info */
     case BadgeInfo = 'withicons-rangoli:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-minus */
+    case BadgeMinus = 'withicons-rangoli:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-percent */
     case BadgePercent = 'withicons-rangoli:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-plus */
+    case BadgePlus = 'withicons-rangoli:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:badge-x */
     case BadgeX = 'withicons-rangoli:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:baggage-claim */
+    case BaggageClaim = 'withicons-rangoli:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:baguette */
     case Baguette = 'withicons-rangoli:baguette';
@@ -327,6 +372,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:banknote */
     case Banknote = 'withicons-rangoli:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-rangoli:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:barcode */
     case Barcode = 'withicons-rangoli:barcode';
@@ -363,6 +411,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bed */
     case Bed = 'withicons-rangoli:bed';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bed-double */
+    case BedDouble = 'withicons-rangoli:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bed-single */
+    case BedSingle = 'withicons-rangoli:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bee */
     case Bee = 'withicons-rangoli:bee';
@@ -412,11 +466,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:black-cat */
     case BlackCat = 'withicons-rangoli:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:blinds */
+    case Blinds = 'withicons-rangoli:blinds';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:blocks */
     case Blocks = 'withicons-rangoli:blocks';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bluetooth */
     case Bluetooth = 'withicons-rangoli:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bluetooth-connected */
+    case BluetoothConnected = 'withicons-rangoli:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bluetooth-off */
     case BluetoothOff = 'withicons-rangoli:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:book */
     case Book = 'withicons-rangoli:book';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:book-heart */
+    case BookHeart = 'withicons-rangoli:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:book-marked */
     case BookMarked = 'withicons-rangoli:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:boxes */
     case Boxes = 'withicons-rangoli:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:boxing-glove */
+    case BoxingGlove = 'withicons-rangoli:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:braces */
     case Braces = 'withicons-rangoli:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:briefcase-medical */
     case BriefcaseMedical = 'withicons-rangoli:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:bring-to-front */
+    case BringToFront = 'withicons-rangoli:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:broom */
     case Broom = 'withicons-rangoli:broom';
@@ -517,11 +586,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cable */
     case Cable = 'withicons-rangoli:cable';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cable-car */
+    case CableCar = 'withicons-rangoli:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cactus */
     case Cactus = 'withicons-rangoli:cactus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cake */
     case Cake = 'withicons-rangoli:cake';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cake-slice */
+    case CakeSlice = 'withicons-rangoli:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calculator */
     case Calculator = 'withicons-rangoli:calculator';
@@ -535,8 +610,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-clock */
     case CalendarClock = 'withicons-rangoli:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-cog */
+    case CalendarCog = 'withicons-rangoli:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-dates */
+    case CalendarDates = 'withicons-rangoli:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-days */
     case CalendarDays = 'withicons-rangoli:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-fold */
+    case CalendarFold = 'withicons-rangoli:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:calendar-heart */
     case CalendarHeart = 'withicons-rangoli:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:camera-off */
     case CameraOff = 'withicons-rangoli:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:camera-plus */
+    case CameraPlus = 'withicons-rangoli:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:candy */
     case Candy = 'withicons-rangoli:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:car-front */
     case CarFront = 'withicons-rangoli:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:caravan */
+    case Caravan = 'withicons-rangoli:caravan';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:carrot */
     case Carrot = 'withicons-rangoli:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cash-register */
     case CashRegister = 'withicons-rangoli:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cassette-tape */
+    case CassetteTape = 'withicons-rangoli:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cast */
     case Cast = 'withicons-rangoli:cast';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:castle */
+    case Castle = 'withicons-rangoli:castle';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cat */
     case Cat = 'withicons-rangoli:cat';
@@ -634,6 +730,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-rangoli:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-bubble */
+    case ChartBubble = 'withicons-rangoli:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-candlestick */
     case ChartCandlestick = 'withicons-rangoli:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-gantt */
     case ChartGantt = 'withicons-rangoli:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-histogram */
+    case ChartHistogram = 'withicons-rangoli:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-line */
     case ChartLine = 'withicons-rangoli:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-pie */
     case ChartPie = 'withicons-rangoli:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-radar */
+    case ChartRadar = 'withicons-rangoli:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-scatter */
     case ChartScatter = 'withicons-rangoli:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-spline */
     case ChartSpline = 'withicons-rangoli:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-treemap */
+    case ChartTreemap = 'withicons-rangoli:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chart-waterfall */
+    case ChartWaterfall = 'withicons-rangoli:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:check */
     case Check = 'withicons-rangoli:check';
@@ -717,6 +828,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chevrons-up-down */
     case ChevronsUpDown = 'withicons-rangoli:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chili */
+    case Chili = 'withicons-rangoli:chili';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:chinese-knot */
     case ChineseKnot = 'withicons-rangoli:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:clock-check */
     case ClockCheck = 'withicons-rangoli:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:clock-plus */
+    case ClockPlus = 'withicons-rangoli:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:close */
     case Close = 'withicons-rangoli:close';
 
@@ -853,8 +970,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cloud-lightning */
     case CloudLightning = 'withicons-rangoli:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cloud-lock */
+    case CloudLock = 'withicons-rangoli:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cloud-moon */
     case CloudMoon = 'withicons-rangoli:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-rangoli:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cloud-off */
     case CloudOff = 'withicons-rangoli:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:contact */
     case Contact = 'withicons-rangoli:contact';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:contact-round */
+    case ContactRound = 'withicons-rangoli:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:contactless */
     case Contactless = 'withicons-rangoli:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:copy-check */
     case CopyCheck = 'withicons-rangoli:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:copy-plus */
+    case CopyPlus = 'withicons-rangoli:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:corner-down-left */
     case CornerDownLeft = 'withicons-rangoli:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:corner-up-right */
     case CornerUpRight = 'withicons-rangoli:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cow */
+    case Cow = 'withicons-rangoli:cow';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:cpu */
     case Cpu = 'withicons-rangoli:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:crown */
     case Crown = 'withicons-rangoli:crown';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:crutch */
+    case Crutch = 'withicons-rangoli:crutch';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:crystal-ball */
     case CrystalBall = 'withicons-rangoli:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:dollar-sign */
     case DollarSign = 'withicons-rangoli:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:dolphin */
+    case Dolphin = 'withicons-rangoli:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:donut */
     case Donut = 'withicons-rangoli:donut';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:door-closed */
     case DoorClosed = 'withicons-rangoli:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:door-lock */
+    case DoorLock = 'withicons-rangoli:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:door-open */
     case DoorOpen = 'withicons-rangoli:door-open';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:download */
     case Download = 'withicons-rangoli:download';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:drafting-compass */
+    case DraftingCompass = 'withicons-rangoli:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:drag-handle */
     case DragHandle = 'withicons-rangoli:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:droplet */
     case Droplet = 'withicons-rangoli:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:droplet-off */
+    case DropletOff = 'withicons-rangoli:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:droplets */
     case Droplets = 'withicons-rangoli:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:egg */
     case Egg = 'withicons-rangoli:egg';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:egg-fried */
+    case EggFried = 'withicons-rangoli:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:elephant */
+    case Elephant = 'withicons-rangoli:elephant';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:eraser */
     case Eraser = 'withicons-rangoli:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:fence */
     case Fence = 'withicons-rangoli:fence';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ferris-wheel */
+    case FerrisWheel = 'withicons-rangoli:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file */
     case File = 'withicons-rangoli:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-audio */
     case FileAudio = 'withicons-rangoli:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-badge */
+    case FileBadge = 'withicons-rangoli:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-box */
+    case FileBox = 'withicons-rangoli:file-box';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-chart */
     case FileChart = 'withicons-rangoli:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-down */
     case FileDown = 'withicons-rangoli:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-heart */
+    case FileHeart = 'withicons-rangoli:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-image */
     case FileImage = 'withicons-rangoli:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-json */
     case FileJson = 'withicons-rangoli:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-key */
+    case FileKey = 'withicons-rangoli:file-key';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-lock */
     case FileLock = 'withicons-rangoli:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-question */
     case FileQuestion = 'withicons-rangoli:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-scan */
+    case FileScan = 'withicons-rangoli:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-search */
     case FileSearch = 'withicons-rangoli:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-signature */
+    case FileSignature = 'withicons-rangoli:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-spreadsheet */
     case FileSpreadsheet = 'withicons-rangoli:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-symlink */
+    case FileSymlink = 'withicons-rangoli:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-terminal */
+    case FileTerminal = 'withicons-rangoli:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-text */
     case FileText = 'withicons-rangoli:file-text';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-up */
     case FileUp = 'withicons-rangoli:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-user */
+    case FileUser = 'withicons-rangoli:file-user';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:file-video */
     case FileVideo = 'withicons-rangoli:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:fingerprint */
     case Fingerprint = 'withicons-rangoli:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:fire-extinguisher */
+    case FireExtinguisher = 'withicons-rangoli:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:firecracker */
     case Firecracker = 'withicons-rangoli:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:fish */
     case Fish = 'withicons-rangoli:fish';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:fishing-rod */
+    case FishingRod = 'withicons-rangoli:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flag */
     case Flag = 'withicons-rangoli:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flask-conical */
     case FlaskConical = 'withicons-rangoli:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flask-round */
+    case FlaskRound = 'withicons-rangoli:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flip-horizontal */
     case FlipHorizontal = 'withicons-rangoli:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flower */
     case Flower = 'withicons-rangoli:flower';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:flower-2 */
+    case Flower_2 = 'withicons-rangoli:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder */
     case Folder = 'withicons-rangoli:folder';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-archive */
+    case FolderArchive = 'withicons-rangoli:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-check */
     case FolderCheck = 'withicons-rangoli:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-closed */
+    case FolderClosed = 'withicons-rangoli:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-code */
+    case FolderCode = 'withicons-rangoli:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-cog */
+    case FolderCog = 'withicons-rangoli:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-down */
     case FolderDown = 'withicons-rangoli:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-git */
+    case FolderGit = 'withicons-rangoli:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-heart */
+    case FolderHeart = 'withicons-rangoli:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-input */
+    case FolderInput = 'withicons-rangoli:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-kanban */
+    case FolderKanban = 'withicons-rangoli:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-key */
+    case FolderKey = 'withicons-rangoli:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-lock */
     case FolderLock = 'withicons-rangoli:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-open */
     case FolderOpen = 'withicons-rangoli:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-output */
+    case FolderOutput = 'withicons-rangoli:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-pen */
+    case FolderPen = 'withicons-rangoli:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-plus */
     case FolderPlus = 'withicons-rangoli:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-search */
     case FolderSearch = 'withicons-rangoli:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-sync */
+    case FolderSync = 'withicons-rangoli:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:folder-tree */
     case FolderTree = 'withicons-rangoli:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:footprints */
     case Footprints = 'withicons-rangoli:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:forklift */
+    case Forklift = 'withicons-rangoli:forklift';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:forward */
     case Forward = 'withicons-rangoli:forward';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:french-fries */
+    case FrenchFries = 'withicons-rangoli:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:frown */
     case Frown = 'withicons-rangoli:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:git-branch-plus */
     case GitBranchPlus = 'withicons-rangoli:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:git-cherry-pick */
+    case GitCherryPick = 'withicons-rangoli:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:git-commit */
     case GitCommit = 'withicons-rangoli:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:grid-2x2 */
     case Grid_2x2 = 'withicons-rangoli:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:grid-3x3 */
+    case Grid_3x3 = 'withicons-rangoli:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:grip-horizontal */
     case GripHorizontal = 'withicons-rangoli:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:gulal */
     case Gulal = 'withicons-rangoli:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ham */
+    case Ham = 'withicons-rangoli:ham';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hammer */
     case Hammer = 'withicons-rangoli:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-coins */
     case HandCoins = 'withicons-rangoli:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-grab */
+    case HandGrab = 'withicons-rangoli:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-heart */
     case HandHeart = 'withicons-rangoli:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-helping */
+    case HandHelping = 'withicons-rangoli:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-metal */
+    case HandMetal = 'withicons-rangoli:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hand-sanitizer */
+    case HandSanitizer = 'withicons-rangoli:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:handshake */
     case Handshake = 'withicons-rangoli:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:heading-3 */
     case Heading_3 = 'withicons-rangoli:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:heading-4 */
+    case Heading_4 = 'withicons-rangoli:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:headphones */
     case Headphones = 'withicons-rangoli:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:history */
     case History = 'withicons-rangoli:history';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hockey */
+    case Hockey = 'withicons-rangoli:hockey';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:holi-splash */
     case HoliSplash = 'withicons-rangoli:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hospital */
     case Hospital = 'withicons-rangoli:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hospital-bed */
+    case HospitalBed = 'withicons-rangoli:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hot-cocoa */
     case HotCocoa = 'withicons-rangoli:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hot-dog */
+    case HotDog = 'withicons-rangoli:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:hotel */
     case Hotel = 'withicons-rangoli:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ice-cream */
     case IceCream = 'withicons-rangoli:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-rangoli:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:id-card */
     case IdCard = 'withicons-rangoli:id-card';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image */
     case Image = 'withicons-rangoli:image';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-down */
+    case ImageDown = 'withicons-rangoli:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-minus */
+    case ImageMinus = 'withicons-rangoli:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-off */
     case ImageOff = 'withicons-rangoli:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-play */
+    case ImagePlay = 'withicons-rangoli:image-play';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-plus */
     case ImagePlus = 'withicons-rangoli:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-sparkles */
     case ImageSparkles = 'withicons-rangoli:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:image-up */
+    case ImageUp = 'withicons-rangoli:image-up';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:images */
     case Images = 'withicons-rangoli:images';
@@ -1537,6 +1822,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:info-circle */
     case InfoCircle = 'withicons-rangoli:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:iron */
+    case Iron = 'withicons-rangoli:iron';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:italic */
     case Italic = 'withicons-rangoli:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:kanban */
     case Kanban = 'withicons-rangoli:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:kayak */
+    case Kayak = 'withicons-rangoli:kayak';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:key */
     case Key = 'withicons-rangoli:key';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:key-round */
     case KeyRound = 'withicons-rangoli:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:key-square */
+    case KeySquare = 'withicons-rangoli:key-square';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:keyboard */
     case Keyboard = 'withicons-rangoli:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:keyboard-off */
+    case KeyboardOff = 'withicons-rangoli:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:kite */
     case Kite = 'withicons-rangoli:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:laddoo */
     case Laddoo = 'withicons-rangoli:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ladybug */
+    case Ladybug = 'withicons-rangoli:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lamp */
     case Lamp = 'withicons-rangoli:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lamp-ceiling */
+    case LampCeiling = 'withicons-rangoli:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lamp-desk */
     case LampDesk = 'withicons-rangoli:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lamp-floor */
+    case LampFloor = 'withicons-rangoli:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:landmark */
     case Landmark = 'withicons-rangoli:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:layout-list */
     case LayoutList = 'withicons-rangoli:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-rangoli:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:layout-template */
     case LayoutTemplate = 'withicons-rangoli:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:leaf */
     case Leaf = 'withicons-rangoli:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:leafy-green */
+    case LeafyGreen = 'withicons-rangoli:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:library */
     case Library = 'withicons-rangoli:library';
@@ -1623,6 +1935,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lightbulb-off */
     case LightbulbOff = 'withicons-rangoli:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lighthouse */
+    case Lighthouse = 'withicons-rangoli:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:link */
     case Link = 'withicons-rangoli:link';
@@ -1639,6 +1954,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-checks */
     case ListChecks = 'withicons-rangoli:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-collapse */
+    case ListCollapse = 'withicons-rangoli:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-filter */
     case ListFilter = 'withicons-rangoli:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-plus */
     case ListPlus = 'withicons-rangoli:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-start */
+    case ListStart = 'withicons-rangoli:list-start';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-todo */
     case ListTodo = 'withicons-rangoli:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-tree */
     case ListTree = 'withicons-rangoli:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-video */
+    case ListVideo = 'withicons-rangoli:list-video';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:list-x */
     case ListX = 'withicons-rangoli:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:loader-circle */
     case LoaderCircle = 'withicons-rangoli:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-rangoli:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:locate-fixed */
     case LocateFixed = 'withicons-rangoli:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lunar-drum */
     case LunarDrum = 'withicons-rangoli:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:lungs */
+    case Lungs = 'withicons-rangoli:lungs';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:magnet */
     case Magnet = 'withicons-rangoli:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:map-pin-check */
     case MapPinCheck = 'withicons-rangoli:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:map-pin-house */
+    case MapPinHouse = 'withicons-rangoli:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:map-pin-off */
     case MapPinOff = 'withicons-rangoli:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:map-pin-plus */
     case MapPinPlus = 'withicons-rangoli:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:map-pinned */
+    case MapPinned = 'withicons-rangoli:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:marigold */
     case Marigold = 'withicons-rangoli:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:megaphone */
     case Megaphone = 'withicons-rangoli:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:megaphone-off */
+    case MegaphoneOff = 'withicons-rangoli:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:meh */
     case Meh = 'withicons-rangoli:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-more */
     case MessageCircleMore = 'withicons-rangoli:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-off */
+    case MessageCircleOff = 'withicons-rangoli:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-plus */
     case MessageCirclePlus = 'withicons-rangoli:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-question */
     case MessageCircleQuestion = 'withicons-rangoli:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-reply */
+    case MessageCircleReply = 'withicons-rangoli:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-warning */
+    case MessageCircleWarning = 'withicons-rangoli:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-circle-x */
+    case MessageCircleX = 'withicons-rangoli:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square */
     case MessageSquare = 'withicons-rangoli:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-dot */
     case MessageSquareDot = 'withicons-rangoli:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-heart */
+    case MessageSquareHeart = 'withicons-rangoli:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-more */
+    case MessageSquareMore = 'withicons-rangoli:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-plus */
     case MessageSquarePlus = 'withicons-rangoli:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-quote */
+    case MessageSquareQuote = 'withicons-rangoli:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:message-square-text */
     case MessageSquareText = 'withicons-rangoli:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:messages */
     case Messages = 'withicons-rangoli:messages';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:messages-square */
+    case MessagesSquare = 'withicons-rangoli:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:mic-2 */
+    case Mic_2 = 'withicons-rangoli:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:mic-vocal */
     case MicVocal = 'withicons-rangoli:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor */
     case Monitor = 'withicons-rangoli:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor-check */
+    case MonitorCheck = 'withicons-rangoli:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor-off */
     case MonitorOff = 'withicons-rangoli:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor-play */
+    case MonitorPlay = 'withicons-rangoli:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor-smartphone */
     case MonitorSmartphone = 'withicons-rangoli:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:monitor-speaker */
+    case MonitorSpeaker = 'withicons-rangoli:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:moon */
     case Moon = 'withicons-rangoli:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:move */
     case Move = 'withicons-rangoli:move';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:move-diagonal */
+    case MoveDiagonal = 'withicons-rangoli:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:mushroom */
     case Mushroom = 'withicons-rangoli:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:music-note */
     case MusicNote = 'withicons-rangoli:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:music-off */
+    case MusicOff = 'withicons-rangoli:music-off';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:navigation */
     case Navigation = 'withicons-rangoli:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:octagon-x */
     case OctagonX = 'withicons-rangoli:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:octopus */
+    case Octopus = 'withicons-rangoli:octopus';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:oven */
     case Oven = 'withicons-rangoli:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:package-plus */
     case PackagePlus = 'withicons-rangoli:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:package-search */
+    case PackageSearch = 'withicons-rangoli:package-search';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:package-x */
     case PackageX = 'withicons-rangoli:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:panel-bottom */
     case PanelBottom = 'withicons-rangoli:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:panel-left */
+    case PanelLeft = 'withicons-rangoli:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:panel-left-close */
     case PanelLeftClose = 'withicons-rangoli:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:paw-print */
     case PawPrint = 'withicons-rangoli:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:peach */
+    case Peach = 'withicons-rangoli:peach';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:peacock-feather */
     case PeacockFeather = 'withicons-rangoli:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pear */
+    case Pear = 'withicons-rangoli:pear';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pen-line */
     case PenLine = 'withicons-rangoli:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pencil */
     case Pencil = 'withicons-rangoli:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pencil-off */
+    case PencilOff = 'withicons-rangoli:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pencil-ruler */
     case PencilRuler = 'withicons-rangoli:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:percent */
     case Percent = 'withicons-rangoli:percent';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:person-cycling */
+    case PersonCycling = 'withicons-rangoli:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:person-dancing */
+    case PersonDancing = 'withicons-rangoli:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:person-running */
     case PersonRunning = 'withicons-rangoli:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:person-swimming */
     case PersonSwimming = 'withicons-rangoli:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:person-walking */
+    case PersonWalking = 'withicons-rangoli:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:phone */
     case Phone = 'withicons-rangoli:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:phone-outgoing */
     case PhoneOutgoing = 'withicons-rangoli:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:phone-plus */
+    case PhonePlus = 'withicons-rangoli:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:piano */
     case Piano = 'withicons-rangoli:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pin-off */
     case PinOff = 'withicons-rangoli:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pinata */
+    case Pinata = 'withicons-rangoli:pinata';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pipette */
     case Pipette = 'withicons-rangoli:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:plum-blossom */
     case PlumBlossom = 'withicons-rangoli:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:plumbob */
+    case Plumbob = 'withicons-rangoli:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:plus */
     case Plus = 'withicons-rangoli:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:popcorn */
     case Popcorn = 'withicons-rangoli:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:postcard */
+    case Postcard = 'withicons-rangoli:postcard';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:potted-plant */
     case PottedPlant = 'withicons-rangoli:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:presentation */
     case Presentation = 'withicons-rangoli:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:pretzel */
+    case Pretzel = 'withicons-rangoli:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:printer */
     case Printer = 'withicons-rangoli:printer';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:printer-check */
+    case PrinterCheck = 'withicons-rangoli:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:projector */
     case Projector = 'withicons-rangoli:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rangoli-pattern */
     case RangoliPattern = 'withicons-rangoli:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rat */
+    case Rat = 'withicons-rangoli:rat';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:receipt */
     case Receipt = 'withicons-rangoli:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:redo */
     case Redo = 'withicons-rangoli:redo';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:redo-2 */
+    case Redo_2 = 'withicons-rangoli:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:refresh */
     case Refresh = 'withicons-rangoli:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rocket */
     case Rocket = 'withicons-rangoli:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:roller-coaster */
+    case RollerCoaster = 'withicons-rangoli:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rolling-pin */
     case RollingPin = 'withicons-rangoli:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rose-bouquet */
     case RoseBouquet = 'withicons-rangoli:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rotate-3d */
+    case Rotate_3d = 'withicons-rangoli:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rotate-ccw */
     case RotateCcw = 'withicons-rangoli:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rss */
     case Rss = 'withicons-rangoli:rss';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:rugby */
+    case Rugby = 'withicons-rangoli:rugby';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ruler */
     case Ruler = 'withicons-rangoli:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:scan-face */
     case ScanFace = 'withicons-rangoli:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:scan-line */
+    case ScanLine = 'withicons-rangoli:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:scan-qr-code */
+    case ScanQrCode = 'withicons-rangoli:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:scan-search */
     case ScanSearch = 'withicons-rangoli:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:screen-share */
     case ScreenShare = 'withicons-rangoli:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:screen-share-off */
+    case ScreenShareOff = 'withicons-rangoli:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:screwdriver */
     case Screwdriver = 'withicons-rangoli:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:send-horizontal */
     case SendHorizontal = 'withicons-rangoli:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:send-to-back */
+    case SendToBack = 'withicons-rangoli:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:server */
     case Server = 'withicons-rangoli:server';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:server-cog */
     case ServerCog = 'withicons-rangoli:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:server-crash */
+    case ServerCrash = 'withicons-rangoli:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:server-off */
     case ServerOff = 'withicons-rangoli:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shield-alert */
     case ShieldAlert = 'withicons-rangoli:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shield-ban */
+    case ShieldBan = 'withicons-rangoli:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shield-check */
     case ShieldCheck = 'withicons-rangoli:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-rangoli:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shield-half */
     case ShieldHalf = 'withicons-rangoli:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shirt */
     case Shirt = 'withicons-rangoli:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shoe */
+    case Shoe = 'withicons-rangoli:shoe';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shopping-bag */
     case ShoppingBag = 'withicons-rangoli:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-rangoli:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shopping-cart-x */
+    case ShoppingCartX = 'withicons-rangoli:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shovel */
     case Shovel = 'withicons-rangoli:shovel';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shower-head */
     case ShowerHead = 'withicons-rangoli:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shrimp */
+    case Shrimp = 'withicons-rangoli:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:shuffle */
     case Shuffle = 'withicons-rangoli:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:signal */
     case Signal = 'withicons-rangoli:signal';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:signal-high */
+    case SignalHigh = 'withicons-rangoli:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:signal-zero */
+    case SignalZero = 'withicons-rangoli:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:signature */
     case Signature = 'withicons-rangoli:signature';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:signpost */
     case Signpost = 'withicons-rangoli:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sim-card */
+    case SimCard = 'withicons-rangoli:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:siren */
     case Siren = 'withicons-rangoli:siren';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:skateboard */
+    case Skateboard = 'withicons-rangoli:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:skip-back */
     case SkipBack = 'withicons-rangoli:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sliders */
     case Sliders = 'withicons-rangoli:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-rangoli:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:smartphone */
     case Smartphone = 'withicons-rangoli:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:smartphone-charging */
     case SmartphoneCharging = 'withicons-rangoli:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:smartphone-lock */
+    case SmartphoneLock = 'withicons-rangoli:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:smartphone-message */
     case SmartphoneMessage = 'withicons-rangoli:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:smile-plus */
     case SmilePlus = 'withicons-rangoli:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:snail */
+    case Snail = 'withicons-rangoli:snail';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:snake */
+    case Snake = 'withicons-rangoli:snake';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:snow-globe */
     case SnowGlobe = 'withicons-rangoli:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:snowboard */
+    case Snowboard = 'withicons-rangoli:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:snowflake */
     case Snowflake = 'withicons-rangoli:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:split */
     case Split = 'withicons-rangoli:split';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:spray-can */
+    case SprayCan = 'withicons-rangoli:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sprout */
     case Sprout = 'withicons-rangoli:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-minus */
     case SquareMinus = 'withicons-rangoli:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-play */
+    case SquarePlay = 'withicons-rangoli:square-play';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-plus */
     case SquarePlus = 'withicons-rangoli:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-rangoli:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-terminal */
     case SquareTerminal = 'withicons-rangoli:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:square-x */
     case SquareX = 'withicons-rangoli:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:squirrel */
+    case Squirrel = 'withicons-rangoli:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:stamp */
     case Stamp = 'withicons-rangoli:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sun-moon */
     case SunMoon = 'withicons-rangoli:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sun-snow */
+    case SunSnow = 'withicons-rangoli:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:sunrise */
     case Sunrise = 'withicons-rangoli:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:superscript */
     case Superscript = 'withicons-rangoli:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:surfboard */
+    case Surfboard = 'withicons-rangoli:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:surprised */
     case Surprised = 'withicons-rangoli:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tablet */
     case Tablet = 'withicons-rangoli:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tablet-smartphone */
+    case TabletSmartphone = 'withicons-rangoli:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:taco */
+    case Taco = 'withicons-rangoli:taco';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tag */
     case Tag = 'withicons-rangoli:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:text-cursor-input */
     case TextCursorInput = 'withicons-rangoli:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:text-quote */
+    case TextQuote = 'withicons-rangoli:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:text-search */
     case TextSearch = 'withicons-rangoli:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ticket */
     case Ticket = 'withicons-rangoli:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ticket-check */
+    case TicketCheck = 'withicons-rangoli:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ticket-percent */
     case TicketPercent = 'withicons-rangoli:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tickets-plane */
+    case TicketsPlane = 'withicons-rangoli:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:timer */
     case Timer = 'withicons-rangoli:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:timer-reset */
     case TimerReset = 'withicons-rangoli:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:toaster */
+    case Toaster = 'withicons-rangoli:toaster';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:toggle */
     case Toggle = 'withicons-rangoli:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:toggle-right */
+    case ToggleRight = 'withicons-rangoli:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:toilet */
     case Toilet = 'withicons-rangoli:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tornado */
     case Tornado = 'withicons-rangoli:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tractor */
+    case Tractor = 'withicons-rangoli:tractor';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:traffic-cone */
     case TrafficCone = 'withicons-rangoli:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:train */
     case Train = 'withicons-rangoli:train';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tram-front */
+    case TramFront = 'withicons-rangoli:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trash */
     case Trash = 'withicons-rangoli:trash';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trash-2 */
     case Trash_2 = 'withicons-rangoli:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trash-x */
+    case TrashX = 'withicons-rangoli:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tree-deciduous */
     case TreeDeciduous = 'withicons-rangoli:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trending-up */
     case TrendingUp = 'withicons-rangoli:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trending-up-down */
+    case TrendingUpDown = 'withicons-rangoli:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:triangle */
     case Triangle = 'withicons-rangoli:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:truck */
     case Truck = 'withicons-rangoli:truck';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:trumpet */
+    case Trumpet = 'withicons-rangoli:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:turtle */
     case Turtle = 'withicons-rangoli:turtle';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tv */
     case Tv = 'withicons-rangoli:tv';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:tv-minimal */
+    case TvMinimal = 'withicons-rangoli:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:type */
     case Type = 'withicons-rangoli:type';
@@ -2800,11 +3355,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:umbrella */
     case Umbrella = 'withicons-rangoli:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:umbrella-off */
+    case UmbrellaOff = 'withicons-rangoli:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:underline */
     case Underline = 'withicons-rangoli:underline';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:undo */
     case Undo = 'withicons-rangoli:undo';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:undo-2 */
+    case Undo_2 = 'withicons-rangoli:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:ungroup */
     case Ungroup = 'withicons-rangoli:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-heart */
     case UserHeart = 'withicons-rangoli:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-key */
+    case UserKey = 'withicons-rangoli:user-key';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-lock */
     case UserLock = 'withicons-rangoli:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-round */
     case UserRound = 'withicons-rangoli:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-round-check */
+    case UserRoundCheck = 'withicons-rangoli:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-round-plus */
+    case UserRoundPlus = 'withicons-rangoli:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:user-search */
     case UserSearch = 'withicons-rangoli:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:users-round */
     case UsersRound = 'withicons-rangoli:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:users-x */
+    case UsersX = 'withicons-rangoli:users-x';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:utensils */
     case Utensils = 'withicons-rangoli:utensils';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:utensils-crossed */
     case UtensilsCrossed = 'withicons-rangoli:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:vacuum */
+    case Vacuum = 'withicons-rangoli:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:variable */
     case Variable = 'withicons-rangoli:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:video-plus */
     case VideoPlus = 'withicons-rangoli:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:violin */
+    case Violin = 'withicons-rangoli:violin';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:virus */
     case Virus = 'withicons-rangoli:virus';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:voicemail */
     case Voicemail = 'withicons-rangoli:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:volcano */
+    case Volcano = 'withicons-rangoli:volcano';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:volleyball */
     case Volleyball = 'withicons-rangoli:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:vr-headset */
     case VrHeadset = 'withicons-rangoli:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:walkie-talkie */
+    case WalkieTalkie = 'withicons-rangoli:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wallet */
     case Wallet = 'withicons-rangoli:wallet';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wallet-cards */
     case WalletCards = 'withicons-rangoli:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wallet-minimal */
+    case WalletMinimal = 'withicons-rangoli:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wand */
     case Wand = 'withicons-rangoli:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:water-balloon */
     case WaterBalloon = 'withicons-rangoli:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:watermelon */
+    case Watermelon = 'withicons-rangoli:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:waves */
     case Waves = 'withicons-rangoli:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsRangoli: string
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:weight */
     case Weight = 'withicons-rangoli:weight';
 
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:whale */
+    case Whale = 'withicons-rangoli:whale';
+
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wheat */
     case Wheat = 'withicons-rangoli:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:whistle */
+    case Whistle = 'withicons-rangoli:whistle';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:wifi */
     case Wifi = 'withicons-rangoli:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsRangoli: string
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:workflow */
     case Workflow = 'withicons-rangoli:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:worm */
+    case Worm = 'withicons-rangoli:worm';
 
     /** @see https://icones.js.org/collection/withicons-rangoli?icon=withicons-rangoli:worried */
     case Worried = 'withicons-rangoli:worried';
